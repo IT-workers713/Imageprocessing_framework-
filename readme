@@ -1,0 +1,6 @@
+pour lancer le programme 
+run command:
+pip install -r requirements.txt 
+after that 
+run :
+python menu_principale_framework.py
