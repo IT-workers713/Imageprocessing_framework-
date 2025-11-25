@@ -1,0 +1,11 @@
+tk
+pillow
+opencv-python
+numpy
+scikit-image
+scipy
+matplotlib
+pandas
+scikit-learn
+mahotas
+seaborn
